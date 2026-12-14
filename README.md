@@ -1,2 +1,0 @@
-# widia/Metode_Numerik
-
